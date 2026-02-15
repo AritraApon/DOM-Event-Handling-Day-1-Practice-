@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Event </title>
+</head>
+
+<body>
+    <main>
+        <!-- mouseover event  -->
+        <section>
+            <h1 id="color_red">If you can change my color please MouseOver Me </h1>
+        </section>
+
+
+        <!-- button section  -->
+        <section>
+
+            <!-- option 1 for Event handler  -->
+            <button onclick="console.log(Math.round(Math.random()*(6-1+1)))">Ramdom Number</button>
+            <input type="text">
+
+            <br> <br>
+
+            <!-- option 2 -->
+            <!-- if you click this btn the background color will be change  -->
+            <button onclick=" makeRed()">BG-Red</button> <!-- red brn -->
+
+            <br> <br>
+
+            <!-- option 3 -->
+            <!-- if you click this btn the background color will be change  -->
+            <button id="bg_black">Bg-black</button> <!--black btn-->
+
+            <br> <br>
+
+            <!-- option 4 addEventListener -->
+            <!-- if you click this btn the background color will be change  -->
+            <button id="bg_green">BG-green</button> <!--black btn-->
+        </section>
+
+        <!-- if i input my name in this input fild and click the update button the name will be change .  -->
+        <section>
+                <h1 id="Name">Please Enter Your Name and click Update Button</h1>
+                <input id="input_Name" type="text" placeholder="Enter your name">
+                <button id="Update_btn">Update</button>
+        </section>
+
+
+
+
+
+
+
+
+    </main>
+
+
+
+    <script src="js/event_one.js"></script>
+    <script src="js/mouseover.js"></script>
+    <script src="js/event_handler.js"></script>
+</body>
+
+</html>
